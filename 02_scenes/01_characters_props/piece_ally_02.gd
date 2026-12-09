@@ -1,4 +1,4 @@
-extends "res://02_scenes/01_characters_props/piece.gd"
+extends Piece
 
 func attack():
 	var targetCoordinates: Array[Vector3]
