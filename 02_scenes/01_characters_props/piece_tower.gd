@@ -1,4 +1,4 @@
-extends "res://02_scenes/01_characters_props/piece.gd"
+extends Piece
 
 func take_damage(damageTaken:int):
 	super.take_damage(damageTaken)
