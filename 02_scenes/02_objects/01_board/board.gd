@@ -5,6 +5,9 @@ class_name Board
 @onready var tileRef = preload("res://02_scenes/02_objects/01_board/tile.tscn")
 const tileSize = Vector2(27.5,40)
 
+@export var levelDataFile: String
+var levelData: Array = []
+
 var tiles: Array[Tile] = []
 
 func create_board():
@@ -33,9 +36,45 @@ func set_zoom():
 	$Camera2D.zoom = Vector2(zoom,zoom)
 	print(zoom)
 
+func read_data():
+	var file = FileAccess.open(levelDataFile, FileAccess.READ)
+	
+	if not file:
+		print("Error opening file")
+		return
+	
+	while !file.eof_reached():
+		var line = file.get_csv_line()
+		var brokenLine: Array = []
+		for i in line[0].split(";"):
+			brokenLine.append(i)
+		if brokenLine.size() == 1:
+			file.close()
+			return
+		if levelData:
+			if levelData.size() == int(brokenLine[0]) + 1:
+				levelData[-1].append([brokenLine[1],Vector3(int(brokenLine[2]),int(brokenLine[3]),int(brokenLine[4]))])
+			elif levelData.size() == int(brokenLine[0]):
+				levelData.append([[brokenLine[1],Vector3(int(brokenLine[2]),int(brokenLine[3]),int(brokenLine[4]))]])
+			else:
+				while levelData.size() != int(brokenLine[0]):
+					levelData.append([])
+				levelData.append([[brokenLine[1],Vector3(int(brokenLine[2]),int(brokenLine[3]),int(brokenLine[4]))]])
+		else:
+			levelData.append([[brokenLine[1],Vector3(int(brokenLine[2]),int(brokenLine[3]),int(brokenLine[4]))]])
+
+func spawn_by_turn(turn:int):
+	var turnContent = levelData[turn]
+	for i in turnContent:
+		var tile:Tile = get_tile(i[1].x, i[1].y, i[1].z)
+		if not tile.isOccupied:
+			tile.add_piece(i[0])
+
 func _ready() -> void:
 	create_board()
 	set_zoom()
+	read_data()
+	spawn_by_turn(0)
 
 func _process(_delta: float) -> void:
 	pass
