@@ -5,4 +5,5 @@ class_name ButtonSpawn
 signal pressed_spawn(type:String)
 
 func _on_pressed() -> void:
+	GlobalAnims.press(self)
 	pressed_spawn.emit(pieceName)

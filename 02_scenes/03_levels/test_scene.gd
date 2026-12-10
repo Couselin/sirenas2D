@@ -14,8 +14,9 @@ func move(dir:Vector3):
 				var newCoords = i.coordinates + dir
 				if board.get_tile(int(newCoords.x),int(newCoords.y),int(newCoords.z)):
 					var newTile:Tile = board.get_tile(int(newCoords.x),int(newCoords.y),int(newCoords.z))
-					piece.change_tile(newTile)
-					break
+					if not newTile.isOccupied:
+						piece.change_tile(newTile)
+						break
 
 func _input(event: InputEvent) -> void:
 	'if event.is_action_pressed("test_q"):

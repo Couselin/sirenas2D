@@ -9,6 +9,7 @@
 anchors_preset = -1
 anchor_right = 0.080000006
 anchor_bottom = 0.143
+offset_right = 0.3999939
 pivot_offset_ratio = Vector2(0.5, 0.5)
 texture_normal = ExtResource("1_sfgnr")
 texture_pressed = ExtResource("3_oabkh")
