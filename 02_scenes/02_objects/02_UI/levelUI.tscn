@@ -1,63 +1,104 @@
 [gd_scene format=3 uid="uid://dgrvsobhs6u5"]
 
+[ext_resource type="Script" uid="uid://deqn5y8dl5xxe" path="res://02_scenes/02_objects/02_UI/level_ui.gd" id="1_cfkm6"]
 [ext_resource type="Texture2D" uid="uid://dec0gw4q32da8" path="res://01_assets/01_sprites/03_UI/99_placeholder/border02.png" id="1_kx0mj"]
 [ext_resource type="Texture2D" uid="uid://cpfb4oo735t4a" path="res://01_assets/01_sprites/03_UI/99_placeholder/border01.png" id="2_38oax"]
 [ext_resource type="PackedScene" uid="uid://bncjn1xpecobf" path="res://02_scenes/02_objects/02_UI/button_spawn.tscn" id="2_sbtj5"]
+[ext_resource type="FontFile" uid="uid://b4tedbtpmfma6" path="res://01_assets/02_fonts/Chewy-Regular.ttf" id="5_7gic3"]
 
-[node name="LevelUI" type="Node2D" unique_id=278331682]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cfkm6"]
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1232152934]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sbtj5"]
 
-[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1916265039]
-anchors_preset = -1
-anchor_left = 0.8
+[node name="LevelUI" type="Control" unique_id=1133516131]
+layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_cfkm6")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1235331959]
+
+[node name="SpawnPanel" type="PanelContainer" parent="CanvasLayer" unique_id=1366391617]
+anchors_preset = -1
+anchor_left = 0.8
+anchor_right = 1.0
+anchor_bottom = 0.6
 pivot_offset_ratio = Vector2(1, 0)
+theme_override_styles/panel = SubResource("StyleBoxEmpty_cfkm6")
+
+[node name="SpawnBackground" type="TextureRect" parent="CanvasLayer/SpawnPanel" unique_id=1430369281]
+clip_contents = true
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 texture = ExtResource("2_38oax")
 expand_mode = 1
-stretch_mode = 4
+stretch_mode = 3
 metadata/_edit_use_anchors_ = true
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/TextureRect" unique_id=911497086]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.19900002
-anchor_top = 0.113000005
-anchor_right = 0.809
-anchor_bottom = 0.558
+[node name="SpawnVBox" type="VBoxContainer" parent="CanvasLayer/SpawnPanel" unique_id=2071678660]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 20
 
-[node name="ButtonAlly01" parent="CanvasLayer/TextureRect/VBoxContainer" unique_id=785888660 instance=ExtResource("2_sbtj5")]
+[node name="ButtonAlly01" parent="CanvasLayer/SpawnPanel/SpawnVBox" unique_id=785888660 instance=ExtResource("2_sbtj5")]
 layout_mode = 2
 size_flags_vertical = 3
 pieceName = "ally01"
 
-[node name="ButtonAlly02" parent="CanvasLayer/TextureRect/VBoxContainer" unique_id=714086818 instance=ExtResource("2_sbtj5")]
+[node name="ButtonAlly02" parent="CanvasLayer/SpawnPanel/SpawnVBox" unique_id=1865396915 instance=ExtResource("2_sbtj5")]
 layout_mode = 2
 size_flags_vertical = 3
 pieceName = "ally02"
 
-[node name="ButtonAllyBarrier" parent="CanvasLayer/TextureRect/VBoxContainer" unique_id=412478418 instance=ExtResource("2_sbtj5")]
+[node name="ButtonAllyBarrier" parent="CanvasLayer/SpawnPanel/SpawnVBox" unique_id=372464809 instance=ExtResource("2_sbtj5")]
 layout_mode = 2
 size_flags_vertical = 3
 pieceName = "allyBarrier"
 
-[node name="TextureRect2" type="TextureRect" parent="CanvasLayer" unique_id=170616745]
+[node name="TurnPanel" type="PanelContainer" parent="CanvasLayer" unique_id=840516195]
 anchors_preset = -1
-anchor_left = -0.2
-anchor_top = -0.35
-anchor_right = 0.2
-anchor_bottom = 1.0
-offset_right = -0.00012207031
-grow_horizontal = 2
-grow_vertical = 2
+anchor_left = -0.15
+anchor_top = -0.25
+theme_override_styles/panel = SubResource("StyleBoxEmpty_sbtj5")
+
+[node name="TurnBackground" type="TextureRect" parent="CanvasLayer/TurnPanel" unique_id=1677063096]
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 texture = ExtResource("1_kx0mj")
-expand_mode = 1
-stretch_mode = 4
+stretch_mode = 3
 metadata/_edit_use_anchors_ = true
+
+[node name="TurnDisplay" type="Label" parent="CanvasLayer/TurnPanel" unique_id=1627694804]
+layout_mode = 2
+size_flags_vertical = 1
+offset_transform_enabled = true
+offset_transform_position_ratio = Vector2(0.2, 0.15)
+theme_override_colors/font_color = Color(0.21176471, 0.02745098, 0.30588236, 1)
+theme_override_fonts/font = ExtResource("5_7gic3")
+theme_override_font_sizes/font_size = 124
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnergyPanel" type="PanelContainer" parent="CanvasLayer" unique_id=438368130]
+anchors_preset = -1
+anchor_top = 0.35
+anchor_right = 0.2
+anchor_bottom = 0.4
+theme_override_styles/panel = SubResource("StyleBoxEmpty_sbtj5")
+
+[node name="EnergyDisplay" type="Label" parent="CanvasLayer/EnergyPanel" unique_id=1869304491]
+layout_mode = 2
+size_flags_vertical = 1
+offset_transform_enabled = true
+offset_transform_position_ratio = Vector2(0.05, 0)
+theme_override_colors/font_color = Color(0.21176471, 0.02745098, 0.30588236, 1)
+theme_override_fonts/font = ExtResource("5_7gic3")
+theme_override_font_sizes/font_size = 64
+text = "Energy: 99"
+vertical_alignment = 1

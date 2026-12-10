@@ -10,6 +10,8 @@ var levelData: Array = []
 
 var tiles: Array[Tile] = []
 
+@onready var levelUI = $LevelUI
+
 func create_board():
 	for i in range(-boardRadius,boardRadius+1):
 		for j in range(-boardRadius,boardRadius+1):
@@ -70,11 +72,17 @@ func spawn_by_turn(turn:int):
 		if not tile.isOccupied:
 			tile.add_piece(i[0])
 
+func attempt_spawn(ally):
+	print(ally)
+
 func _ready() -> void:
 	create_board()
 	set_zoom()
 	read_data()
+	levelUI.update_data(1,1)
 	spawn_by_turn(0)
+	for i in levelUI.buttons:
+		i.pressed_spawn.connect(attempt_spawn)
 
 func _process(_delta: float) -> void:
 	pass

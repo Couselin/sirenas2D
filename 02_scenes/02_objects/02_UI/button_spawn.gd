@@ -1,10 +1,8 @@
 extends TextureButton
+class_name ButtonSpawn
 
 @export var pieceName:String
-
-func _ready() -> void:
-	pass
-
+signal pressed_spawn(type:String)
 
 func _on_pressed() -> void:
-	pass
+	pressed_spawn.emit(pieceName)
