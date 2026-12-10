@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://isjt5pnwwomu"]
 
 [ext_resource type="Script" uid="uid://es528rrmtaov" path="res://02_scenes/02_objects/01_board/board.gd" id="1_h01q4"]
+[ext_resource type="PackedScene" uid="uid://dgrvsobhs6u5" path="res://02_scenes/02_objects/02_UI/levelUI.tscn" id="2_7pb8y"]
 
 [node name="Board" type="Node2D" unique_id=449338046]
 script = ExtResource("1_h01q4")
@@ -8,3 +9,5 @@ boardRadius = 5
 levelDataFile = "res://01_assets/03_data/data.txt"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1373461260]
+
+[node name="LevelUI" parent="." unique_id=278331682 instance=ExtResource("2_7pb8y")]

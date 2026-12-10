@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bncjn1xpecobf"]
+
+[ext_resource type="Texture2D" uid="uid://1tr225lggmef" path="res://01_assets/01_sprites/03_UI/99_placeholder/button01.png" id="1_sfgnr"]
+[ext_resource type="Texture2D" uid="uid://nbv1uutro13l" path="res://01_assets/01_sprites/03_UI/99_placeholder/button03.png" id="2_vjf6q"]
+[ext_resource type="Texture2D" uid="uid://y2xjvcrehpnq" path="res://01_assets/01_sprites/03_UI/99_placeholder/button02.png" id="3_oabkh"]
+[ext_resource type="Script" uid="uid://dhocjm8s1fpd2" path="res://02_scenes/02_objects/02_UI/button_spawn.gd" id="4_vjf6q"]
+
+[node name="Button" type="TextureButton" unique_id=785888660]
+anchors_preset = -1
+anchor_right = 0.080000006
+anchor_bottom = 0.143
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture_normal = ExtResource("1_sfgnr")
+texture_pressed = ExtResource("3_oabkh")
+texture_hover = ExtResource("2_vjf6q")
+stretch_mode = 3
+script = ExtResource("4_vjf6q")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]
