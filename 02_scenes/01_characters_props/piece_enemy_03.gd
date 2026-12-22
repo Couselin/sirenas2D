@@ -1,4 +1,4 @@
-extends "res://02_scenes/01_characters_props/piece.gd"
+extends Piece
 
 func move():
 	var targetCoordinates = GlobalBoard.diagonal_tiles(Vector3(0,0,0))

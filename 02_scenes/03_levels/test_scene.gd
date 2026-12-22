@@ -14,15 +14,16 @@ func move(dir:Vector3):
 				var newCoords = i.coordinates + dir
 				if board.get_tile(int(newCoords.x),int(newCoords.y),int(newCoords.z)):
 					var newTile:Tile = board.get_tile(int(newCoords.x),int(newCoords.y),int(newCoords.z))
-					piece.change_tile(newTile)
-					break
+					if not newTile.isOccupied:
+						piece.change_tile(newTile)
+						break
 
 func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("test_q"):
+	'if event.is_action_pressed("test_q"):
 		controlledPiece.attack()
 	if event.is_action_pressed("test_e"):
-		controlledPiece.move()
-	'if event.is_action_pressed("test_e"):
+		controlledPiece.move()'
+	if event.is_action_pressed("test_e"):
 		move(GlobalBoard.dirNorthEast)
 	if event.is_action_pressed("test_z"):
 		move(GlobalBoard.dirSouthWest)
@@ -33,7 +34,7 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("test_c"):
 		move(GlobalBoard.dirSouthEast)
 	if event.is_action_pressed("test_q"):
-		move(GlobalBoard.dirNorthWest)'
+		move(GlobalBoard.dirNorthWest)
 
 func _ready() -> void:
 	board.get_tile(0,0,0).add_piece("tower")
