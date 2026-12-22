@@ -5,6 +5,9 @@ var buttons:Array[ButtonSpawn] = []
 @onready var turnDisplay:Label = $CanvasLayer/TurnPanel/TurnDisplay
 @onready var energyDisplay:Label = $CanvasLayer/EnergyMargin/EnergyDisplay
 
+func update_energy(energy:int):
+	energyDisplay.text = "Energy: " + str(energy)
+
 func update_data(turn:int, energy:int):
 	turnDisplay.text = str(turn)
 	energyDisplay.text = "Energy: " + str(energy)

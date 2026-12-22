@@ -7,6 +7,7 @@
 script = ExtResource("2_4b42g")
 life = 10
 damage = 4
+cost = 6
 
 [node name="Sprite2D" parent="." index="0" unique_id=1397319377]
 modulate = Color(1, 0.78431374, 1, 1)

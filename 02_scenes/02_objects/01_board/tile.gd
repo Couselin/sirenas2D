@@ -3,12 +3,26 @@ class_name Tile
 
 @export var coordinates:Vector3
 var isOccupied:bool = false
+var allyCanOccupy:bool = false
 
 func highlight(on:bool):
 	if on:
 		$Sprite2D.modulate = Color(0.5,0.8,0.8,1)
 	else:
 		$Sprite2D.modulate = Color(1,1,1,1)
+
+func highlight_evil(on:bool):
+	if on:
+		$Sprite2D.modulate = Color(0.926, 0.355, 0.357, 1.0)
+	else:
+		$Sprite2D.modulate = Color(1,1,1,1)
+
+func attempt_add_piece(piece,cost):
+	var buttonSetRef = load("res://02_scenes/02_objects/02_UI/buttonSet_place.tscn")
+	var newButtonSet = buttonSetRef.instantiate() as ButtonSetPlace
+	newButtonSet.allyName = piece
+	newButtonSet.allyCost = cost
+	add_child(newButtonSet)
 
 func add_piece(piece):
 	var pieceRef = load("res://02_scenes/01_characters_props/piece_"+piece+".tscn")
@@ -27,6 +41,7 @@ func get_board():
 	return board
 
 func _ready() -> void:
+	highlight_evil(true)	#delete later
 	pass
 
 func _process(delta: float) -> void:

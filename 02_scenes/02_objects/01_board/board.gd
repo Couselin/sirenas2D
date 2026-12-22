@@ -12,12 +12,17 @@ var tiles: Array[Tile] = []
 
 @onready var levelUI = $LevelUI
 
+var energy: int = 100
+
 func create_board():
 	for i in range(-boardRadius,boardRadius+1):
 		for j in range(-boardRadius,boardRadius+1):
 			for k in range(-boardRadius,boardRadius+1):
 				if i + j + k == 0:
 					create_tile(i,j,k)
+	for i in GlobalBoard.tiles_in_range(Vector3(0,0,0),boardRadius-1):
+		get_tile(i.x,i.y,i.z).allyCanOccupy = true
+		get_tile(i.x,i.y,i.z).highlight_evil(false)	#delete later
 
 func create_tile(x:int,y:int,z:int):
 	var newTile = tileRef.instantiate() as Tile
@@ -72,15 +77,27 @@ func spawn_by_turn(turn:int):
 		if not tile.isOccupied:
 			tile.add_piece(i[0])
 
-func attempt_spawn(ally):
-	print(ally)
+func attempt_spawn(ally:String):
+	var allyScene: PackedScene = load("res://02_scenes/01_characters_props/piece_"+ally+".tscn")
+	var cost
+	if allyScene._bundled.names.find("cost") > 1:
+		cost = allyScene._bundled.variants[allyScene._bundled.names.find("cost")]
+	else:
+		return
+	if energy >= cost:
+		get_tile(0,0,0).attempt_add_piece(ally,cost)
+	else:
+		return
+
+func update_energy(modifier:int):
+	energy += modifier
+	levelUI.update_energy(energy)
 
 func _ready() -> void:
 	create_board()
 	set_zoom()
 	read_data()
-	levelUI.update_data(1,1)
-	spawn_by_turn(0)
+	levelUI.update_data(1,energy)
 	for i in levelUI.buttons:
 		i.pressed_spawn.connect(attempt_spawn)
 
