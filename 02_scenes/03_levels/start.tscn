@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://c6awgxi3c4o4"]
+
+[ext_resource type="Script" uid="uid://30prtcdywbyw" path="res://02_scenes/03_levels/start.gd" id="1_eeqqx"]
+[ext_resource type="PackedScene" uid="uid://dyxv166ohplge" path="res://02_scenes/02_objects/02_UI/button_generic.tscn" id="1_eu2jh"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eeqqx"]
+bg_color = Color(0.7294118, 0.89411765, 0.91764706, 1)
+
+[node name="Start" type="Node2D" unique_id=1958177353]
+script = ExtResource("1_eeqqx")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1849462867]
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=818057270]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer/MarginContainer" unique_id=793752079]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_eeqqx")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MarginContainer/PanelContainer" unique_id=1094026055]
+layout_mode = 2
+alignment = 1
+
+[node name="ButtonSart" parent="CanvasLayer/MarginContainer/PanelContainer/VBoxContainer" unique_id=785888660 instance=ExtResource("1_eu2jh")]
+layout_mode = 2
+ignore_texture_size = false
+text = "Start"
+
+[connection signal="pressed_action" from="CanvasLayer/MarginContainer/PanelContainer/VBoxContainer/ButtonSart" to="." method="open_level_selection"]

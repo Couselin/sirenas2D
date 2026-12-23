@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c8c1r116qpddk" path="res://02_scenes/03_levels/level_selection.gd" id="1_4a6w3"]
 [ext_resource type="PackedScene" uid="uid://cye2g51fik27m" path="res://02_scenes/02_objects/02_UI/button_selectLevel.tscn" id="1_i6uyi"]
+[ext_resource type="PackedScene" uid="uid://dyxv166ohplge" path="res://02_scenes/02_objects/02_UI/button_generic.tscn" id="3_d8fp5"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_51sv3"]
 bg_color = Color(0.7294118, 0.89411765, 0.91764706, 1)
@@ -70,3 +71,20 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 level = 4
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/MarginContainer" unique_id=1051333312]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="Button" parent="CanvasLayer/MarginContainer/MarginContainer" unique_id=903177997 instance=ExtResource("3_d8fp5")]
+custom_minimum_size = Vector2(400, 150)
+layout_mode = 2
+size_flags_vertical = 8
+text = "Return"
+
+[connection signal="pressed_action" from="CanvasLayer/MarginContainer/MarginContainer/Button" to="." method="return_to_start"]
