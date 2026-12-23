@@ -10,7 +10,8 @@ var levelData: Array = []
 
 var tiles: Array[Tile] = []
 
-@onready var levelUI = $LevelUI
+@onready var levelUI:LevelUI = $LevelUI
+@export var availableAllys:int = 3
 
 var energy: int = 100
 
@@ -41,7 +42,6 @@ func get_tile(x:int,y:int,z:int):
 func set_zoom():
 	var zoom:float = get_viewport_rect().size.y / (tileSize.y * (boardRadius + 1) * 2)
 	$Camera2D.zoom = Vector2(zoom,zoom)
-	print(zoom)
 
 func read_data():
 	var file = FileAccess.open(levelDataFile, FileAccess.READ)
@@ -95,6 +95,9 @@ func update_energy(modifier:int):
 
 func _ready() -> void:
 	create_board()
+	levelUI.setup_UI(availableAllys)
+	print(availableAllys)
+	print(levelUI.availableAllys)
 	set_zoom()
 	read_data()
 	levelUI.update_data(1,energy)

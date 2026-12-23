@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://dx4b2qu0ievxb"]
+
+[ext_resource type="Script" uid="uid://c8c1r116qpddk" path="res://02_scenes/03_levels/level_selection.gd" id="1_4a6w3"]
+[ext_resource type="PackedScene" uid="uid://cye2g51fik27m" path="res://02_scenes/02_objects/02_UI/button_selectLevel.tscn" id="1_i6uyi"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_51sv3"]
+bg_color = Color(0.7294118, 0.89411765, 0.91764706, 1)
+
+[node name="LevelSelection" type="Node2D" unique_id=1094869269]
+script = ExtResource("1_4a6w3")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=63862365]
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=254733874]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer/MarginContainer" unique_id=1062436109]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_51sv3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MarginContainer/PanelContainer" unique_id=323119680]
+layout_mode = 2
+alignment = 1
+
+[node name="TopHBox" type="HBoxContainer" parent="CanvasLayer/MarginContainer/PanelContainer/VBoxContainer" unique_id=1437226851]
+custom_minimum_size = Vector2(0.4, 0)
+layout_mode = 2
+theme_override_constants/separation = 80
+alignment = 1
+
+[node name="ButtonLevel1" parent="CanvasLayer/MarginContainer/PanelContainer/VBoxContainer/TopHBox" unique_id=1371613555 instance=ExtResource("1_i6uyi")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+level = 1
+
+[node name="ButtonLevel3" parent="CanvasLayer/MarginContainer/PanelContainer/VBoxContainer/TopHBox" unique_id=1476290672 instance=ExtResource("1_i6uyi")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+level = 3
+
+[node name="ButtonLevel5" parent="CanvasLayer/MarginContainer/PanelContainer/VBoxContainer/TopHBox" unique_id=886713953 instance=ExtResource("1_i6uyi")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+level = 5
+
+[node name="BottomHBox" type="HBoxContainer" parent="CanvasLayer/MarginContainer/PanelContainer/VBoxContainer" unique_id=2015519936]
+layout_mode = 2
+theme_override_constants/separation = 80
+alignment = 1
+
+[node name="ButtonLevel2" parent="CanvasLayer/MarginContainer/PanelContainer/VBoxContainer/BottomHBox" unique_id=785888660 instance=ExtResource("1_i6uyi")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+level = 2
+
+[node name="ButtonLevel4" parent="CanvasLayer/MarginContainer/PanelContainer/VBoxContainer/BottomHBox" unique_id=1139735927 instance=ExtResource("1_i6uyi")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+level = 4
