@@ -6,6 +6,7 @@
 [node name="Piece" unique_id=759563159 instance=ExtResource("1_3p65s")]
 script = ExtResource("2_aqx87")
 life = 20
+cost = 2
 
 [node name="Sprite2D" parent="." index="0" unique_id=1397319377]
 modulate = Color(0.78431374, 1, 1, 1)

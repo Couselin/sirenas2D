@@ -14,13 +14,17 @@ func move(dir:Vector3):
 				var newCoords = i.coordinates + dir
 				if board.get_tile(int(newCoords.x),int(newCoords.y),int(newCoords.z)):
 					var newTile:Tile = board.get_tile(int(newCoords.x),int(newCoords.y),int(newCoords.z))
-					piece.change_tile(newTile)
-					break
+					if not newTile.isOccupied:
+						piece.change_tile(newTile)
+						break
 
 func _input(event: InputEvent) -> void:
+	'if event.is_action_pressed("test_q"):
+		controlledPiece.attack()
 	if event.is_action_pressed("test_e"):
-		controlledPiece.move()
-		'move(GlobalBoard.dirNorthEast)
+		controlledPiece.move()'
+	if event.is_action_pressed("test_e"):
+		move(GlobalBoard.dirNorthEast)
 	if event.is_action_pressed("test_z"):
 		move(GlobalBoard.dirSouthWest)
 	if event.is_action_pressed("test_d"):
@@ -30,13 +34,13 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("test_c"):
 		move(GlobalBoard.dirSouthEast)
 	if event.is_action_pressed("test_q"):
-		move(GlobalBoard.dirNorthWest)'
+		move(GlobalBoard.dirNorthWest)
 
 func _ready() -> void:
 	board.get_tile(0,0,0).add_piece("tower")
 	board.get_tile(0,1,-1).add_piece("ally01")
-	board.get_tile(-4,5,-1).add_piece("enemy01")
-	controlledPiece = board.get_tile(-4,5,-1).get_piece()
+	board.get_tile(0,3,-3).add_piece("enemy03")
+	controlledPiece = board.get_tile(0,3,-3).get_piece()
 	controlledPiece.set_direction(GlobalBoard.dirNorthEast)
 	pass
 

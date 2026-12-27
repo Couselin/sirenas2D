@@ -1,0 +1,129 @@
+[gd_scene format=3 uid="uid://bh2xqnarlgqqd"]
+
+[ext_resource type="Script" uid="uid://b712pkrjt85wd" path="res://02_scenes/02_objects/02_UI/button_set_place.gd" id="1_ek8iw"]
+[ext_resource type="Texture2D" uid="uid://chwaqqd066rhm" path="res://01_assets/01_sprites/01_characters_props/99_placeholders/alienYellow.png" id="2_g0wdr"]
+[ext_resource type="Texture2D" uid="uid://bctj6mj5ncjqk" path="res://01_assets/01_sprites/03_UI/99_placeholder/border03.png" id="3_nrdpo"]
+[ext_resource type="PackedScene" uid="uid://bc21ubqlf4dhw" path="res://02_scenes/02_objects/02_UI/button_place.tscn" id="4_t7a05"]
+[ext_resource type="Texture2D" uid="uid://jk7li43ohnmk" path="res://01_assets/01_sprites/03_UI/99_placeholder/rotate.png" id="5_g0wdr"]
+[ext_resource type="Texture2D" uid="uid://b27jrlt1epihs" path="res://01_assets/01_sprites/03_UI/99_placeholder/northwest.png" id="6_ek8iw"]
+[ext_resource type="Texture2D" uid="uid://bpfdvxfyx0471" path="res://01_assets/01_sprites/03_UI/99_placeholder/northeast.png" id="7_0htow"]
+[ext_resource type="Texture2D" uid="uid://cbhawxddcfk4n" path="res://01_assets/01_sprites/03_UI/99_placeholder/west.png" id="8_qki10"]
+[ext_resource type="Texture2D" uid="uid://c4fbsdtgyv3no" path="res://01_assets/01_sprites/03_UI/99_placeholder/east.png" id="9_6ps5n"]
+[ext_resource type="Texture2D" uid="uid://cqgjccpdgn6nh" path="res://01_assets/01_sprites/03_UI/99_placeholder/southwest.png" id="10_fs3h3"]
+[ext_resource type="Texture2D" uid="uid://bwlbt81cb658i" path="res://01_assets/01_sprites/03_UI/99_placeholder/southeast.png" id="11_lc2aj"]
+[ext_resource type="Texture2D" uid="uid://b6s3n8kpuliue" path="res://01_assets/01_sprites/03_UI/99_placeholder/cancel.png" id="12_vlwkk"]
+[ext_resource type="Texture2D" uid="uid://d278nmejy2mp1" path="res://01_assets/01_sprites/03_UI/99_placeholder/accept.png" id="13_8j2eo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nrdpo"]
+
+[node name="ButtonSet" type="Node2D" unique_id=759563159]
+z_index = 20
+script = ExtResource("1_ek8iw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1397319377]
+modulate = Color(1, 1, 1, 0.5)
+texture = ExtResource("2_g0wdr")
+
+[node name="ButtonSetPanel" type="PanelContainer" parent="." unique_id=2128568192]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_nrdpo")
+
+[node name="Background" type="TextureRect" parent="ButtonSetPanel" unique_id=1557869830]
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3_nrdpo")
+stretch_mode = 4
+
+[node name="ButtonSetVBox" type="VBoxContainer" parent="ButtonSetPanel" unique_id=1143765554]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="TopHBox" type="HBoxContainer" parent="ButtonSetPanel/ButtonSetVBox" unique_id=1929892721]
+layout_mode = 2
+alignment = 1
+
+[node name="RotateButton" parent="ButtonSetPanel/ButtonSetVBox/TopHBox" unique_id=785888660 instance=ExtResource("4_t7a05")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+action = "Rotate"
+icon = ExtResource("5_g0wdr")
+
+[node name="MovementVBox" type="VBoxContainer" parent="ButtonSetPanel/ButtonSetVBox" unique_id=885891425]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="NorthHBox" type="HBoxContainer" parent="ButtonSetPanel/ButtonSetVBox/MovementVBox" unique_id=621308198]
+layout_mode = 2
+theme_override_constants/separation = 100
+alignment = 1
+
+[node name="NorthWestButton" parent="ButtonSetPanel/ButtonSetVBox/MovementVBox/NorthHBox" unique_id=1129753251 instance=ExtResource("4_t7a05")]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+action = "NorthWest"
+icon = ExtResource("6_ek8iw")
+
+[node name="NorthEastButton" parent="ButtonSetPanel/ButtonSetVBox/MovementVBox/NorthHBox" unique_id=144295168 instance=ExtResource("4_t7a05")]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+action = "NorthEast"
+icon = ExtResource("7_0htow")
+
+[node name="EastWestHBox" type="HBoxContainer" parent="ButtonSetPanel/ButtonSetVBox/MovementVBox" unique_id=1734359994]
+layout_mode = 2
+theme_override_constants/separation = 120
+alignment = 1
+
+[node name="WestButton" parent="ButtonSetPanel/ButtonSetVBox/MovementVBox/EastWestHBox" unique_id=986037050 instance=ExtResource("4_t7a05")]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+action = "West"
+icon = ExtResource("8_qki10")
+
+[node name="EastButton" parent="ButtonSetPanel/ButtonSetVBox/MovementVBox/EastWestHBox" unique_id=970101635 instance=ExtResource("4_t7a05")]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+action = "East"
+icon = ExtResource("9_6ps5n")
+
+[node name="SouthHBox" type="HBoxContainer" parent="ButtonSetPanel/ButtonSetVBox/MovementVBox" unique_id=1940004847]
+layout_mode = 2
+theme_override_constants/separation = 100
+alignment = 1
+
+[node name="SouthWestButton" parent="ButtonSetPanel/ButtonSetVBox/MovementVBox/SouthHBox" unique_id=1679627441 instance=ExtResource("4_t7a05")]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+action = "SouthWest"
+icon = ExtResource("10_fs3h3")
+
+[node name="SouthEastButton" parent="ButtonSetPanel/ButtonSetVBox/MovementVBox/SouthHBox" unique_id=2096442559 instance=ExtResource("4_t7a05")]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+action = "SouthEast"
+icon = ExtResource("11_lc2aj")
+
+[node name="BottomHBox" type="HBoxContainer" parent="ButtonSetPanel/ButtonSetVBox" unique_id=1041726659]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="CancelButton" parent="ButtonSetPanel/ButtonSetVBox/BottomHBox" unique_id=515164392 instance=ExtResource("4_t7a05")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+action = "Cancel"
+icon = ExtResource("12_vlwkk")
+
+[node name="AcceptButton" parent="ButtonSetPanel/ButtonSetVBox/BottomHBox" unique_id=543847244 instance=ExtResource("4_t7a05")]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+action = "Accept"
+icon = ExtResource("13_8j2eo")

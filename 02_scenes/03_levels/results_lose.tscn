@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cr7n8pqeal265"]
+
+[ext_resource type="Script" uid="uid://hqf588n7us0g" path="res://02_scenes/03_levels/results_lose.gd" id="1_0lojj"]
+[ext_resource type="PackedScene" uid="uid://dyxv166ohplge" path="res://02_scenes/02_objects/02_UI/button_generic.tscn" id="2_j7ny8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eeqqx"]
+bg_color = Color(0.7294118, 0.89411765, 0.91764706, 1)
+
+[node name="ResultsLose" type="Node2D" unique_id=1958177353]
+script = ExtResource("1_0lojj")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1849462867]
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=818057270]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer/MarginContainer" unique_id=793752079]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_eeqqx")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/MarginContainer/PanelContainer" unique_id=1889243112]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="Button" parent="CanvasLayer/MarginContainer/PanelContainer/MarginContainer" unique_id=785888660 instance=ExtResource("2_j7ny8")]
+custom_minimum_size = Vector2(400, 150)
+layout_mode = 2
+size_flags_vertical = 8
+text = "Return"
+
+[connection signal="pressed_action" from="CanvasLayer/MarginContainer/PanelContainer/MarginContainer/Button" to="." method="return_to_selection"]
