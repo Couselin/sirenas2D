@@ -43,8 +43,7 @@ func _ready() -> void:
 	$ButtonSetPanel/ButtonSetVBox/TopHBox/RotateButton.pressed_place.connect(pressed_rotate)
 	$ButtonSetPanel/ButtonSetVBox/BottomHBox/AcceptButton.pressed_place.connect(pressed_accept)
 	$ButtonSetPanel/ButtonSetVBox/BottomHBox/CancelButton.pressed_place.connect(pressed_cancel)
-	print(allyCost)
-	print(allyName)
+	$Sprite2D.texture = texture
 
 func _process(delta: float) -> void:
 	pass

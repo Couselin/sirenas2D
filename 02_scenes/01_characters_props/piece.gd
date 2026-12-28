@@ -1,6 +1,7 @@
 extends Node2D
 class_name Piece
 
+@export var sprite:Texture
 @export var isAlly:bool = true
 @export var life:int
 @export var damage:int
@@ -40,6 +41,8 @@ func _ready() -> void:
 	tile = get_parent()
 	tile.isOccupied = true
 	position = tileOffset
+	$Sprite2D.texture = sprite
+	print(sprite)
 
 func _process(delta: float) -> void:
 	$LifeDisplay.text = str(life) #delete later

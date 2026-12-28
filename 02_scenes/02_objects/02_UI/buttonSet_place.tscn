@@ -22,6 +22,7 @@ script = ExtResource("1_ek8iw")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1397319377]
 modulate = Color(1, 1, 1, 0.5)
+scale = Vector2(0.1, 0.1)
 texture = ExtResource("2_g0wdr")
 
 [node name="ButtonSetPanel" type="PanelContainer" parent="." unique_id=2128568192]
