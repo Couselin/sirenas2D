@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bi1hmtpkww5cm"]
+
+[ext_resource type="PackedScene" uid="uid://isjt5pnwwomu" path="res://02_scenes/02_objects/01_board/board.tscn" id="1_ov33q"]
+
+[node name="Level02" type="Node2D" unique_id=63037674]
+
+[node name="Board" parent="." unique_id=449338046 instance=ExtResource("1_ov33q")]
+boardRadius = 4
+levelDataFile = "res://01_assets/03_data/enemies_level02.txt"
+availableAllys = 2

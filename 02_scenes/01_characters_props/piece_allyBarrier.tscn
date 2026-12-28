@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b06sanjvd2xmw"]
+
+[ext_resource type="PackedScene" uid="uid://c3jro2i0xfdyw" path="res://02_scenes/01_characters_props/piece.tscn" id="1_3p65s"]
+[ext_resource type="Script" uid="uid://dkdah8qw35f0h" path="res://02_scenes/01_characters_props/piece_ally_barrier.gd" id="2_aqx87"]
+[ext_resource type="Texture2D" uid="uid://cssywlpngf5d1" path="res://01_assets/01_sprites/01_characters_props/enemy01_idle01.png" id="3_alntr"]
+
+[node name="Piece2" unique_id=759563159 instance=ExtResource("1_3p65s")]
+script = ExtResource("2_aqx87")
+sprite = ExtResource("3_alntr")
+life = 20
+cost = 2
