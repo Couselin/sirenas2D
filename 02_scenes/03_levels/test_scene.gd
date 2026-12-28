@@ -37,9 +37,11 @@ func _input(event: InputEvent) -> void:
 		move(GlobalBoard.dirNorthWest)
 
 func _ready() -> void:
-	board.get_tile(0,0,0).add_piece("tower")
-	board.get_tile(0,1,-1).add_piece("ally01")
-	board.get_tile(0,3,-3).add_piece("enemy03")
+	board.get_tile(0,0,0).add_piece("ally01")
+	board.get_tile(0,1,-1).add_piece("ally02")
+	board.get_tile(0,2,-2).add_piece("enemy01")
+	board.get_tile(0,3,-3).add_piece("enemy02")
+	board.get_tile(0,4,-4).add_piece("enemy03")
 	controlledPiece = board.get_tile(0,3,-3).get_piece()
 	controlledPiece.set_direction(GlobalBoard.dirNorthEast)
 	pass
