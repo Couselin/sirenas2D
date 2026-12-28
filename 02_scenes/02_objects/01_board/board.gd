@@ -80,12 +80,15 @@ func spawn_by_turn(turn:int):
 func attempt_spawn(ally:String):
 	var allyScene: PackedScene = load("res://02_scenes/01_characters_props/piece_"+ally+".tscn")
 	var cost
+	var texture
+	if allyScene._bundled.names.find("texture") > 1:
+		texture = allyScene._bundled.variants[allyScene._bundled.names.find("sprite")]
 	if allyScene._bundled.names.find("cost") > 1:
 		cost = allyScene._bundled.variants[allyScene._bundled.names.find("cost")]
 	else:
 		return
 	if energy >= cost:
-		get_tile(0,0,0).attempt_add_piece(ally,cost)
+		get_tile(0,0,0).attempt_add_piece(ally,cost,texture)
 	else:
 		return
 
@@ -96,8 +99,6 @@ func update_energy(modifier:int):
 func _ready() -> void:
 	create_board()
 	levelUI.setup_UI(availableAllys)
-	print(availableAllys)
-	print(levelUI.availableAllys)
 	set_zoom()
 	read_data()
 	levelUI.update_data(1,energy)

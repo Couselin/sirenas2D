@@ -17,11 +17,13 @@ func highlight_evil(on:bool):
 	else:
 		$Sprite2D.modulate = Color(1,1,1,1)
 
-func attempt_add_piece(piece,cost):
+func attempt_add_piece(piece,cost,texture):
 	var buttonSetRef = load("res://02_scenes/02_objects/02_UI/buttonSet_place.tscn")
 	var newButtonSet = buttonSetRef.instantiate() as ButtonSetPlace
 	newButtonSet.allyName = piece
 	newButtonSet.allyCost = cost
+	if texture:
+		newButtonSet.texture = texture
 	add_child(newButtonSet)
 
 func add_piece(piece):

@@ -4,7 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://chwaqqd066rhm" path="res://01_assets/01_sprites/01_characters_props/99_placeholders/alienYellow.png" id="1_ojma6"]
 
 [node name="Piece" type="Node2D" unique_id=759563159]
+z_index = 5
+scale = Vector2(0.1, 0.1)
 script = ExtResource("1_j0tpl")
+sprite = ExtResource("1_ojma6")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1397319377]
 texture = ExtResource("1_ojma6")
