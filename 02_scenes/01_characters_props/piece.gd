@@ -1,6 +1,7 @@
 extends Node2D
 class_name Piece
 
+@export var sprite:Texture
 @export var isAlly:bool = true
 @export var life:int
 @export var damage:int
@@ -31,6 +32,7 @@ func change_tile(new_tile:Tile):
 	tile.isOccupied = true
 	reparent(tile)
 	position = tileOffset
+	GlobalAnims.jump($Sprite2D)
 
 func set_direction(new_direction:Vector3):
 	direction = new_direction
@@ -39,6 +41,8 @@ func _ready() -> void:
 	tile = get_parent()
 	tile.isOccupied = true
 	position = tileOffset
+	$Sprite2D.texture = sprite
+	print(sprite)
 
 func _process(delta: float) -> void:
 	$LifeDisplay.text = str(life) #delete later

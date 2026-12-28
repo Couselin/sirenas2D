@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cye2g51fik27m"]
+
+[ext_resource type="Texture2D" uid="uid://1tr225lggmef" path="res://01_assets/01_sprites/03_UI/99_placeholder/button01.png" id="1_brcuj"]
+[ext_resource type="Texture2D" uid="uid://y2xjvcrehpnq" path="res://01_assets/01_sprites/03_UI/99_placeholder/button02.png" id="2_l246n"]
+[ext_resource type="Texture2D" uid="uid://nbv1uutro13l" path="res://01_assets/01_sprites/03_UI/99_placeholder/button03.png" id="3_8sy24"]
+[ext_resource type="FontFile" uid="uid://b4tedbtpmfma6" path="res://01_assets/02_fonts/Chewy-Regular.ttf" id="4_brcuj"]
+[ext_resource type="Script" uid="uid://bt85qbapf2ttc" path="res://02_scenes/02_objects/02_UI/button_select_level.gd" id="4_l246n"]
+
+[node name="Button" type="TextureButton" unique_id=785888660]
+custom_minimum_size = Vector2(400, 400)
+anchors_preset = -1
+anchor_right = 0.208
+anchor_bottom = 0.37
+offset_right = 0.63998413
+offset_bottom = 0.3999939
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture_normal = ExtResource("1_brcuj")
+texture_pressed = ExtResource("2_l246n")
+texture_hover = ExtResource("3_8sy24")
+stretch_mode = 4
+script = ExtResource("4_l246n")
+
+[node name="Label" type="Label" parent="." unique_id=1248318867]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_brcuj")
+theme_override_font_sizes/font_size = 124
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

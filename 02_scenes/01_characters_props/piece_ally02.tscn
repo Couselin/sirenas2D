@@ -2,11 +2,15 @@
 
 [ext_resource type="PackedScene" uid="uid://c3jro2i0xfdyw" path="res://02_scenes/01_characters_props/piece.tscn" id="1_iress"]
 [ext_resource type="Script" uid="uid://b76d22eotes0k" path="res://02_scenes/01_characters_props/piece_ally_02.gd" id="2_4b42g"]
+[ext_resource type="Texture2D" uid="uid://d278nmejy2mp1" path="res://01_assets/01_sprites/03_UI/99_placeholder/accept.png" id="3_pw4la"]
+[ext_resource type="Texture2D" uid="uid://bap5tk8petqi2" path="res://01_assets/01_sprites/01_characters_props/ally02_idle01.png" id="3_q5iry"]
 
-[node name="Piece" unique_id=759563159 instance=ExtResource("1_iress")]
+[node name="Piece2" unique_id=759563159 instance=ExtResource("1_iress")]
 script = ExtResource("2_4b42g")
+sprite = ExtResource("3_q5iry")
 life = 10
 damage = 4
+cost = 6
 
 [node name="Sprite2D" parent="." index="0" unique_id=1397319377]
-modulate = Color(1, 0.78431374, 1, 1)
+texture = ExtResource("3_pw4la")

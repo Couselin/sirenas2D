@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://dlixfk5syhqb4"]
 
 [ext_resource type="PackedScene" uid="uid://c3jro2i0xfdyw" path="res://02_scenes/01_characters_props/piece.tscn" id="1_ctcef"]
+[ext_resource type="Script" uid="uid://bmxflpyyabs4o" path="res://02_scenes/01_characters_props/piece_enemy_02.gd" id="2_bnrcy"]
+[ext_resource type="Texture2D" uid="uid://3ni8fu7ehvol" path="res://01_assets/01_sprites/01_characters_props/enemy02_idle01.png" id="3_thfhx"]
 
 [node name="Piece" unique_id=759563159 instance=ExtResource("1_ctcef")]
+script = ExtResource("2_bnrcy")
+sprite = ExtResource("3_thfhx")
 isAlly = false
 life = 8
 damage = 10
-
-[node name="Sprite2D" parent="." index="0" unique_id=1397319377]
-modulate = Color(0.78431374, 1, 0.78431374, 1)
+movementRange = 3
