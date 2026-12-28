@@ -71,11 +71,12 @@ func read_data():
 			levelData.append([[brokenLine[1],Vector3(int(brokenLine[2]),int(brokenLine[3]),int(brokenLine[4]))]])
 
 func spawn_by_turn(turn:int):
-	var turnContent = levelData[turn]
-	for i in turnContent:
-		var tile:Tile = get_tile(i[1].x, i[1].y, i[1].z)
-		if not tile.isOccupied:
-			tile.add_piece(i[0])
+	if turn < levelData.size():
+		var turnContent = levelData[turn]
+		for i in turnContent:
+			var tile:Tile = get_tile(i[1].x, i[1].y, i[1].z)
+			if not tile.isOccupied:
+				tile.add_piece(i[0])
 
 func attempt_spawn(ally:String):
 	var allyScene: PackedScene = load("res://02_scenes/01_characters_props/piece_"+ally+".tscn")

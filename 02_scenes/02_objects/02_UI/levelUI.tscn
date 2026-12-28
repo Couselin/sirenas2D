@@ -109,3 +109,20 @@ theme_override_fonts/font = ExtResource("5_7gic3")
 theme_override_font_sizes/font_size = 64
 text = "Energy: 99"
 vertical_alignment = 1
+
+[node name="FinishButton" type="Button" parent="CanvasLayer" unique_id=1033896469]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -326.0
+offset_top = -159.0
+offset_right = -75.0
+offset_bottom = -69.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 36
+text = "Listo :P"
+
+[connection signal="pressed" from="CanvasLayer/FinishButton" to="." method="_on_finish_button_pressed"]

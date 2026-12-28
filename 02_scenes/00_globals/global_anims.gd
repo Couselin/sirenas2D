@@ -16,3 +16,8 @@ func press(sprite):
 	tween.tween_property(sprite, "scale", Vector2(1.05,0.95), 0.05)
 	tween.tween_property(sprite, "scale", Vector2(0.95,1.05), 0.05)
 	tween.tween_property(sprite, "scale", Vector2(1,1), 0.1)
+
+func damage(sprite):
+	var tween = create_tween()
+	tween.tween_property(sprite, "modulate", Color(1,0,0), 0.05)
+	tween.tween_property(sprite, "modulate", Color(1,1,1), 0.05)

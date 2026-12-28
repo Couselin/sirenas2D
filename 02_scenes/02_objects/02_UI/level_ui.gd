@@ -5,6 +5,13 @@ var availableAllys:int = 3
 var buttons:Array[ButtonSpawn] = []
 @onready var turnDisplay:Label = $CanvasLayer/TurnPanel/TurnDisplay
 @onready var energyDisplay:Label = $CanvasLayer/EnergyMargin/EnergyDisplay
+@onready var finishButton: Button = $CanvasLayer/FinishButton
+
+signal selection_finished
+
+func _ready() -> void:
+	finishButton.visible = false
+	pass
 
 func update_energy(energy:int):
 	energyDisplay.text = "Energy: " + str(energy)
@@ -21,3 +28,7 @@ func setup_UI(available:int):
 			button.disabled = true
 		else:
 			buttons.append(button)
+
+
+func _on_finish_button_pressed() -> void:
+	selection_finished.emit()

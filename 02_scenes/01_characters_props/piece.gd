@@ -25,6 +25,7 @@ func cause_damage(target:Piece):
 
 func take_damage(damageTaken:int):
 	life -= damageTaken
+	GlobalAnims.damage(self)
 
 func change_tile(new_tile:Tile):
 	tile.isOccupied = false
