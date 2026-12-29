@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bjepg6bemdkj6"]
+
+[ext_resource type="PackedScene" uid="uid://isjt5pnwwomu" path="res://02_scenes/02_objects/01_board/board.tscn" id="1_qm4f8"]
+
+[node name="Level03" type="Node2D" unique_id=63037674]
+
+[node name="Board" parent="." unique_id=449338046 instance=ExtResource("1_qm4f8")]
+levelDataFile = "res://01_assets/03_data/enemies_level03.txt"

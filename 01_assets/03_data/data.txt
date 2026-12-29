@@ -1,0 +1,6 @@
+﻿0;obstacle;-2;2;0
+0;obstacle;1;-2;1
+1;enemy01;0;3;-3
+2;enemy01;0;3;-3
+2;enemy01;0;-3;3
+4;enemy01;3;-3;0

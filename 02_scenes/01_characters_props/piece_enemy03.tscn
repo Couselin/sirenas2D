@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://3isjcc4d00od"]
+
+[ext_resource type="PackedScene" uid="uid://c3jro2i0xfdyw" path="res://02_scenes/01_characters_props/piece.tscn" id="1_jf4a0"]
+[ext_resource type="Script" uid="uid://ci512fdiopkd" path="res://02_scenes/01_characters_props/piece_enemy_03.gd" id="2_7am7r"]
+[ext_resource type="Texture2D" uid="uid://b8yhico10oaiu" path="res://01_assets/01_sprites/01_characters_props/enemy03_idle01.png" id="3_123ck"]
+
+[node name="Piece" unique_id=759563159 instance=ExtResource("1_jf4a0")]
+script = ExtResource("2_7am7r")
+sprite = ExtResource("3_123ck")
+isAlly = false
+life = 13
+damage = 7
+movementRange = 2
