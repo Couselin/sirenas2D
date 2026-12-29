@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://ct4ca2y5tqnvu"]
 
+[ext_resource type="Script" uid="uid://fpxg7tkm67oy" path="res://02_scenes/03_levels/level_manager.gd" id="1_ptesp"]
 [ext_resource type="PackedScene" uid="uid://isjt5pnwwomu" path="res://02_scenes/02_objects/01_board/board.tscn" id="1_y6skq"]
 
 [node name="Level01" type="Node2D" unique_id=63037674]
+script = ExtResource("1_ptesp")
 
 [node name="Board" parent="." unique_id=449338046 instance=ExtResource("1_y6skq")]
 boardRadius = 4
