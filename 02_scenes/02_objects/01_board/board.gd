@@ -13,7 +13,8 @@ var tiles: Array[Tile] = []
 @onready var levelUI:LevelUI = $LevelUI
 @export var availableAllys:int = 3
 
-var energy: int = 100
+var energy: int = 7
+var max_energy: int = 10
 
 func create_board():
 	for i in range(-boardRadius,boardRadius+1):
@@ -95,6 +96,10 @@ func attempt_spawn(ally:String):
 
 func update_energy(modifier:int):
 	energy += modifier
+	if energy < 0:
+		energy = 0
+	elif energy > max_energy:
+		energy = max_energy
 	levelUI.update_energy(energy)
 
 func _ready() -> void:

@@ -5,7 +5,6 @@
 
 [node name="BaseLevel" type="Node2D" unique_id=1378544637]
 script = ExtResource("1_2os6d")
-initialEnergy = 20
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2039269329]
 anchors_preset = 8
@@ -21,4 +20,5 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Board" parent="." unique_id=449338046 instance=ExtResource("1_hvghs")]
+boardRadius = 4
 levelDataFile = "res://01_assets/03_data/enemies_level01.txt"

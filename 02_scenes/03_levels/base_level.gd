@@ -3,8 +3,6 @@ class_name BaseLevel
 
 var currentTurn: int = 1
 
-@export var initialEnergy: int = 100
-
 @onready var board: Board = $Board
 @onready var levelUI: LevelUI = $Board/LevelUI
 @onready var filter: ColorRect = $ColorRect
@@ -14,7 +12,6 @@ var currentPhase: phase = phase.SELECTION
 
 
 func _ready() -> void:
-	board.update_energy(initialEnergy-100)
 	board.get_tile(0,0,0).add_piece("tower")
 	# it's -100 because that's the default in the board, 
 	# but i think we should make it 0 and set a diferent amount of energy 
@@ -23,7 +20,6 @@ func _ready() -> void:
 	print("TURNO: "+str(currentTurn))
 	board.spawn_by_turn(currentTurn-1)
 	activate_selection_ui()
-	pass
 
 func activate_selection_ui():
 	currentPhase = phase.SELECTION
@@ -42,9 +38,8 @@ func move_allies():
 		for child in tile.get_children():
 			if child is Piece:
 				if child.isAlly:
-					child.move()
 					child.attack()
-					await get_tree().create_timer(1).timeout
+					await get_tree().create_timer(Global.movementCadence).timeout
 	move_enemies()
 
 func move_enemies():
@@ -56,11 +51,11 @@ func move_enemies():
 				if !child.isAlly:
 					child.move()
 					child.attack()
-					await get_tree().create_timer(1).timeout
+					await get_tree().create_timer(Global.movementCadence).timeout
 	next_turn()
 
 func next_turn():
-	board.update_energy(10)
+	board.update_energy(3)
 	currentTurn += 1
 	levelUI.turnDisplay.text = str(currentTurn)
 	print("TURNO: "+str(currentTurn))
