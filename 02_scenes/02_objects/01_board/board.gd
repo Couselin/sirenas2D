@@ -3,7 +3,7 @@ class_name Board
 
 @export var boardRadius: int = 0
 @onready var tileRef = preload("res://02_scenes/02_objects/01_board/tile.tscn")
-const tileSize = Vector2(27.5,40)
+const tileSize = Vector2(124,174)
 
 @export var levelDataFile: String
 var levelData: Array = []

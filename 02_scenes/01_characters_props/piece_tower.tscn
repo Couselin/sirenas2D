@@ -2,7 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://c3jro2i0xfdyw" path="res://02_scenes/01_characters_props/piece.tscn" id="1_jl30o"]
 [ext_resource type="Script" uid="uid://dun8s3uytm4f5" path="res://02_scenes/01_characters_props/piece_tower.gd" id="2_6ugjp"]
+[ext_resource type="Texture2D" uid="uid://bu6qsifydtmre" path="res://01_assets/01_sprites/02_sets/02_board/99_placeholders/tower_idle01.png" id="3_l8gaw"]
 
 [node name="Piece" unique_id=759563159 instance=ExtResource("1_jl30o")]
 script = ExtResource("2_6ugjp")
+sprite = ExtResource("3_l8gaw")
 life = 100
+
+[node name="Sprite2D" parent="." index="0" unique_id=1397319377]
+scale = Vector2(1, 1)
+offset = Vector2(0, -75)

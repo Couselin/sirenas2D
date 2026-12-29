@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ges6n5wsxj0d"
-path="res://.godot/imported/ally03_idle01.png-f07d8024d3297ddc73ea3fdb356e5db8.ctex"
+uid="uid://bu6qsifydtmre"
+path="res://.godot/imported/tower_idle01.png-feedca918b08ba05f3c912a19edc3b48.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://01_assets/01_sprites/01_characters_props/ally03_idle01.png"
-dest_files=["res://.godot/imported/ally03_idle01.png-f07d8024d3297ddc73ea3fdb356e5db8.ctex"]
+source_file="res://01_assets/01_sprites/02_sets/02_board/99_placeholders/tower_idle01.png"
+dest_files=["res://.godot/imported/tower_idle01.png-feedca918b08ba05f3c912a19edc3b48.ctex"]
 
 [params]
 

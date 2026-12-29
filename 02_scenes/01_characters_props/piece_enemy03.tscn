@@ -11,3 +11,6 @@ isAlly = false
 life = 13
 damage = 7
 movementRange = 2
+
+[node name="Sprite2D" parent="." index="0" unique_id=1397319377]
+offset = Vector2(0, -75)

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dnnoy7x1ac2fh"
-path="res://.godot/imported/barrera_placeholder.png-3cde48b2446bb14fb72abf4b5b5c726d.ctex"
+uid="uid://o32igppmho3m"
+path="res://.godot/imported/floor_tile01.png-e7e5b60767e2e1dd276f83980ba6f931.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://01_assets/01_sprites/01_characters_props/99_placeholders/barrera_placeholder.png"
-dest_files=["res://.godot/imported/barrera_placeholder.png-3cde48b2446bb14fb72abf4b5b5c726d.ctex"]
+source_file="res://01_assets/01_sprites/02_sets/02_board/floor_tile01.png"
+dest_files=["res://.godot/imported/floor_tile01.png-e7e5b60767e2e1dd276f83980ba6f931.ctex"]
 
 [params]
 

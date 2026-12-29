@@ -14,3 +14,4 @@ cost = 6
 
 [node name="Sprite2D" parent="." index="0" unique_id=1397319377]
 texture = ExtResource("3_pw4la")
+offset = Vector2(0, -75)
