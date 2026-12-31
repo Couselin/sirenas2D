@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ctx6h7gxfcq4r"
+path="res://.godot/imported/Hover nivel.mp3-ba4bf2d3f945b4ddcfc9360fc5bab911.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Selección nivel/Hover nivel.mp3"
+dest_files=["res://.godot/imported/Hover nivel.mp3-ba4bf2d3f945b4ddcfc9360fc5bab911.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

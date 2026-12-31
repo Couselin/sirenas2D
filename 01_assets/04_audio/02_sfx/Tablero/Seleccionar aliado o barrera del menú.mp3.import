@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cgo7asquqh5gx"
+path="res://.godot/imported/Seleccionar aliado o barrera del menú.mp3-832d796c239d55658feec4da0e28cc6a.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Tablero/Seleccionar aliado o barrera del menú.mp3"
+dest_files=["res://.godot/imported/Seleccionar aliado o barrera del menú.mp3-832d796c239d55658feec4da0e28cc6a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

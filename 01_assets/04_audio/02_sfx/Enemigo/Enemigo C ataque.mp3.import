@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c7yxdx4v2olkq"
+path="res://.godot/imported/Enemigo C ataque.mp3-1f9eff829826f54b6796f09cce7380b7.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Enemigo/Enemigo C ataque.mp3"
+dest_files=["res://.godot/imported/Enemigo C ataque.mp3-1f9eff829826f54b6796f09cce7380b7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

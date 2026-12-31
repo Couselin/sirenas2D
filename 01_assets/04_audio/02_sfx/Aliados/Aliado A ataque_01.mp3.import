@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cp7j41n40irde"
+path="res://.godot/imported/Aliado A ataque_01.mp3-73422f1b110e375f9dedda3f27eccf90.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Aliados/Aliado A ataque_01.mp3"
+dest_files=["res://.godot/imported/Aliado A ataque_01.mp3-73422f1b110e375f9dedda3f27eccf90.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

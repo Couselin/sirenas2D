@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://hm07101fua5i"
+path="res://.godot/imported/Enemigo movimiento_02.mp3-f5ea1529cc700280f6c2f8a96b1018fe.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Enemigo/Enemigo movimiento_02.mp3"
+dest_files=["res://.godot/imported/Enemigo movimiento_02.mp3-f5ea1529cc700280f6c2f8a96b1018fe.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

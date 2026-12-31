@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c8qsnvsrlvr5n"
+path="res://.godot/imported/Torre destrucción.mp3-b18a52e2a6db1349e23c66465a63c932.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Torre y Barrera/Torre destrucción.mp3"
+dest_files=["res://.godot/imported/Torre destrucción.mp3-b18a52e2a6db1349e23c66465a63c932.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

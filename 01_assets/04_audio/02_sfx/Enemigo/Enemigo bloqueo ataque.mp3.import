@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://rk1xn5lh7g5v"
+path="res://.godot/imported/Enemigo bloqueo ataque.mp3-56a163c4a4d32a9d44ae61553ec5bebe.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Enemigo/Enemigo bloqueo ataque.mp3"
+dest_files=["res://.godot/imported/Enemigo bloqueo ataque.mp3-56a163c4a4d32a9d44ae61553ec5bebe.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

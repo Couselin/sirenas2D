@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bsqoqy8j0yn30"
+path="res://.godot/imported/Barrera destrucción.mp3-332f17a64540e2a36282825765daed7d.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Torre y Barrera/Barrera destrucción.mp3"
+dest_files=["res://.godot/imported/Barrera destrucción.mp3-332f17a64540e2a36282825765daed7d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

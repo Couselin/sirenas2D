@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bg8ldcpwtmpej"
+path="res://.godot/imported/Fin de turno.mp3-ea6dda77c49d00677dae45bce60c5818.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Turno y Recursos/Fin de turno.mp3"
+dest_files=["res://.godot/imported/Fin de turno.mp3-ea6dda77c49d00677dae45bce60c5818.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

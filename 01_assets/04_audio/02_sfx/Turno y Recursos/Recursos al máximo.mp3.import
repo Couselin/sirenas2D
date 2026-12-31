@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://betjmgdh86ppp"
+path="res://.godot/imported/Recursos al máximo.mp3-f3d084329c094361a88f1fb279627133.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Turno y Recursos/Recursos al máximo.mp3"
+dest_files=["res://.godot/imported/Recursos al máximo.mp3-f3d084329c094361a88f1fb279627133.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

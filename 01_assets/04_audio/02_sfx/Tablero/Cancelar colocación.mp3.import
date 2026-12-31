@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d1tpfdsl03og5"
+path="res://.godot/imported/Cancelar colocación.mp3-a59fdaadedb336bc662debc9cdfae215.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Tablero/Cancelar colocación.mp3"
+dest_files=["res://.godot/imported/Cancelar colocación.mp3-a59fdaadedb336bc662debc9cdfae215.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

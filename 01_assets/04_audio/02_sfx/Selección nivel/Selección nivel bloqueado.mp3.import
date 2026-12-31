@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ciwwtfk5gsflu"
+path="res://.godot/imported/Selección nivel bloqueado.mp3-200a8f6b693e3b403b3b13ad69a5e1e3.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Selección nivel/Selección nivel bloqueado.mp3"
+dest_files=["res://.godot/imported/Selección nivel bloqueado.mp3-200a8f6b693e3b403b3b13ad69a5e1e3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

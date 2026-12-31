@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bta2r8xro14a8"
+path="res://.godot/imported/Aparición resulados_02.mp3-97efe31a1822ebc802f8c0e475f9dc2e.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Resultados/Aparición resulados_02.mp3"
+dest_files=["res://.godot/imported/Aparición resulados_02.mp3-97efe31a1822ebc802f8c0e475f9dc2e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

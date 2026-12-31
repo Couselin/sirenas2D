@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c5roiuf6gubej"
+path="res://.godot/imported/Barrera daño.mp3-e97ba3ad01340b47b99a5d8a7d18594e.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Torre y Barrera/Barrera daño.mp3"
+dest_files=["res://.godot/imported/Barrera daño.mp3-e97ba3ad01340b47b99a5d8a7d18594e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

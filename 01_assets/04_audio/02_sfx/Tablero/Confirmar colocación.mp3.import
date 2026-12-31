@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dd18trav6ahqi"
+path="res://.godot/imported/Confirmar colocación.mp3-fce0ac5926b054e957e573a0e51e0a82.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Tablero/Confirmar colocación.mp3"
+dest_files=["res://.godot/imported/Confirmar colocación.mp3-fce0ac5926b054e957e573a0e51e0a82.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

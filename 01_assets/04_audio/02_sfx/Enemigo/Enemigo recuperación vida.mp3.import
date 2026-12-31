@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ds7lxxsbb5uom"
+path="res://.godot/imported/Enemigo recuperación vida.mp3-10ee5a9d6f7c6bba00a05763108483bc.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Enemigo/Enemigo recuperación vida.mp3"
+dest_files=["res://.godot/imported/Enemigo recuperación vida.mp3-10ee5a9d6f7c6bba00a05763108483bc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

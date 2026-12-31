@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dcc6v0p5t1cs5"
+path="res://.godot/imported/Torre recibir daño.mp3-ee71ed1b65ff9c2bdcb45289580df058.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/Torre y Barrera/Torre recibir daño.mp3"
+dest_files=["res://.godot/imported/Torre recibir daño.mp3-ee71ed1b65ff9c2bdcb45289580df058.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

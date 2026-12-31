@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cbgsou1y3crql"
+path="res://.godot/imported/Jingle de victoria.mp3-cc6353b44a1cfd0bdff41a5bee626490.mp3str"
+
+[deps]
+
+source_file="res://01_assets/04_audio/02_sfx/VictoriaDerrota/Jingle de victoria.mp3"
+dest_files=["res://.godot/imported/Jingle de victoria.mp3-cc6353b44a1cfd0bdff41a5bee626490.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
